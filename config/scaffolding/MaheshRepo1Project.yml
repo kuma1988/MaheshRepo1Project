@@ -7,6 +7,11 @@ packages:
   gitUrl: https://github.com/kuma1988
   gitUsername: kuma1988
   gitBranch: main
+- name: SIQAJDBCAdapterTests
+  gitServerName: SIQAGitHubTest
+  gitUrl: https://github.com/manoj-jannu-IBM
+  gitUsername: manoj-jannu-IBM
+  gitBranch: main
 configurationVariables:
   jdbcfunc.SAPTxStore.failFastMode: false
   jdbcfunc.SAPTxStore.connPoolAlias: SAP TxStore Pool
