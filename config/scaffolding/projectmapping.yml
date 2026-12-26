@@ -1,0 +1,10 @@
+version: "1.0"
+projectName: MaheshRepo1Project
+runtimes:
+- runtimeAlias: Cloud Designtime
+  assets:
+  - name: GV1
+    type: workflow
+    uid: fldb0ededb8a13e367912f31
+    stepId: a0
+    reference: GB_1:readGlobalvariable
