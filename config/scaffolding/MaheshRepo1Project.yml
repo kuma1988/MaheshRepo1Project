@@ -26,10 +26,43 @@ packages:
   gitUsername: manoj-jannu-IBM
   gitBranch: main
 - name: WmSalesforceProvider
+  version: 10.7.0.0.71
   wpmServer: https://packages.webmethods.io
   wpmRegistry: supported
 services:
+- serviceName: project.maheshrepo1.WmSalesforceProvider.com_softwareag_cloudstreams_salesforce_v53.connections:kuma
+  packages:
+  - name: MaheshRepo1Project
+    version: "1.0"
+  - name: DADA_GlobalVariable1
+    version: "1.0"
+  - name: SIQAJDBCAdapterTests
+    version: "1.0"
+  - name: WmJDBCAdapter
+    version: 10.3.0.0.34
+    wpmServer: https://packages.webmethods.io
+    wpmRegistry: licensed
+  - name: WmSalesforceProvider
+    version: 10.7.0.0.71
+  - name: DADA_RefDataDocTypeTests
+    version: "1.0"
 - serviceName: project.maheshrepo1.WmSalesforceProvider.com_softwareag_cloudstreams_salesforce_v53.connections:kumatest
+  packages:
+  - name: MaheshRepo1Project
+    version: "1.0"
+  - name: DADA_GlobalVariable1
+    version: "1.0"
+  - name: SIQAJDBCAdapterTests
+    version: "1.0"
+  - name: WmJDBCAdapter
+    version: 10.3.0.0.34
+    wpmServer: https://packages.webmethods.io
+    wpmRegistry: licensed
+  - name: WmSalesforceProvider
+    version: 10.7.0.0.71
+  - name: DADA_RefDataDocTypeTests
+    version: "1.0"
+- serviceName: project.maheshrepo1.WmSalesforceProvider.com_softwareag_cloudstreams_salesforce_v53.connections:testSoap
   packages:
   - name: MaheshRepo1Project
     version: "1.0"
@@ -113,88 +146,284 @@ services:
   packages:
   - name: DADA_RefDataDocTypeTests
     version: "1.0"
+- serviceName: project.maheshrepo1.integrations:SFtest
+  packages:
+  - name: MaheshRepo1Project
+    version: "1.0"
+  - name: DADA_GlobalVariable1
+    version: "1.0"
+  - name: SIQAJDBCAdapterTests
+    version: "1.0"
+  - name: WmJDBCAdapter
+    version: 10.3.0.0.34
+    wpmServer: https://packages.webmethods.io
+    wpmRegistry: licensed
+  - name: WmSalesforceProvider
+    version: 10.7.0.0.71
+  - name: DADA_RefDataDocTypeTests
+    version: "1.0"
+- serviceName: project.maheshrepo1.WmSalesforceProvider.com_softwareag_cloudstreams_salesforce_v53.operations.actions:kumatestsoap
+  packages:
+  - name: MaheshRepo1Project
+    version: "1.0"
+  - name: DADA_GlobalVariable1
+    version: "1.0"
+  - name: SIQAJDBCAdapterTests
+    version: "1.0"
+  - name: WmJDBCAdapter
+    version: 10.3.0.0.34
+    wpmServer: https://packages.webmethods.io
+    wpmRegistry: licensed
+  - name: WmSalesforceProvider
+    version: 10.7.0.0.71
+  - name: DADA_RefDataDocTypeTests
+    version: "1.0"
 configurationVariables:
-  ? cloudstreamsconnection.project..maheshrepo1..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:kumatest.cn.providerUrl
-  : https://orgfarm-f511aefe02-dev-ed.develop.my.salesforce.com/services/Soap/u/53.0
-  ? cloudstreamsconnection.project..maheshrepo1..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:kumatest.expireTimeout
-  : "1000"
-  jdbcfunc.SAPTxStore.failFastMode: false
+  ? cloudstreamsconnection.project..maheshrepo1..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:kuma.startupRetryCount
+  : "0"
+  ? cloudstreamsconnection.project..maheshrepo1..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:kuma.poolIncrementSize
+  : "1"
   ? cloudstreamsconnection.project..maheshrepo1..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:kumatest.cn.retryCount
   : "3"
-  ? cloudstreamsconnection.project..maheshrepo1..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:kumatest.maximumPoolSize
-  : "10"
-  ? cloudstreamsconnection.project..maheshrepo1..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:kumatest.connectionEnabled
+  ? cloudstreamsconnection.project..maheshrepo1..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:kuma.oauth_v20.authorizationHeaderInTokenRefresh
   : "false"
-  ? cloudstreamsconnection.project..maheshrepo1..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:kumatest.pr.followServerRedirects
+  ? cloudstreamsconnection.project..maheshrepo1..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:testSoap.cn.retryIfRequestSentOk
   : "true"
-  ? cloudstreamsconnection.project..maheshrepo1..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:kumatest.poolIncrementSize
-  : "1"
-  ? cloudstreamsconnection.project..maheshrepo1..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:kumatest.rh.requestHeaderNames
-  : "Content-Type,SOAPAction"
-  ? cloudstreamsconnection.project..maheshrepo1..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:kumatest.pr.useExpectCont
-  : "false"
-  ? cloudstreamsconnection.project..maheshrepo1..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:kumatest.cr.password
-  : "{AES}/69gGBoAT2guVtbr7K3CXpRj9rq5q59YEEkOzaiJgqaBi+qfuZgBwz3iFvqDWl1P"
-  ? cloudstreamsconnection.project..maheshrepo1..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:kumatest.pr.userAgent
-  : Cloudstreams
-  ? cloudstreamsconnection.project..maheshrepo1..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:kumatest.pr.serverRedirectMax
-  : "5"
-  ? cloudstreamsconnection.project..maheshrepo1..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:kumatest.sessionExpiry
-  : "14"
-  ? cloudstreamsconnection.project..maheshrepo1..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:kumatest.pr.allowCircularRedirects
+  ? cloudstreamsconnection.project..maheshrepo1..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:testSoap.blockTimeout
+  : "1000"
+  ? cloudstreamsconnection.project..maheshrepo1..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:testSoap.cn.sockBuffSize
+  : "8192"
+  ? cloudstreamsconnection.project..maheshrepo1..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:testSoap.pr.allowCircularRedirects
   : "true"
   ? cloudstreamsconnection.project..maheshrepo1..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:kumatest.cn.readTimeout
   : "180000"
-  ? cloudstreamsconnection.project..maheshrepo1..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:kumatest.cn.idleTimeout
-  : "-1"
-  ? cloudstreamsconnection.project..maheshrepo1..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:kumatest.minimumPoolSize
-  : "1"
+  ? cloudstreamsconnection.project..maheshrepo1..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:testSoap.pr.serverRedirectMax
+  : "5"
   ? cloudstreamsconnection.project..maheshrepo1..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:kumatest.cn.reuseAddr
   : "false"
-  ? cloudstreamsconnection.project..maheshrepo1..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:kumatest.startupRetryCount
-  : "0"
-  ? cloudstreamsconnection.project..maheshrepo1..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:kumatest.blockTimeout
-  : "1000"
-  ? cloudstreamsconnection.project..maheshrepo1..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:kumatest.cn.enableCompression
+  ? cloudstreamsconnection.project..maheshrepo1..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:testSoap.cn.enableCompression
   : "false"
+  ? cloudstreamsconnection.project..maheshrepo1..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:kuma.oauth_v20.refreshToken
+  : "{AES}EQHy/XAuhQ5jza5ZKR2OX2aRG9b0kW9rPMXAkNSljzgsQVHUP6oWl21IzdJmxjTyG5/wpUEaX25O0N2KvUR4xBJAH+kkGCihHXguHLPhOkVRbsXyBebXXytmv/3IY8IJ"
   ? cloudstreamsconnection.project..maheshrepo1..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:kumatest.cn.hostnameVerifier
   : org.apache.http.conn.ssl.DefaultHostnameVerifier
-  jdbcfunc.SAPTxStore.connPoolAlias: SAP TxStore Pool
-  ? cloudstreamsconnection.project..maheshrepo1..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:kumatest.cn.retryIfRequestSentOk
-  : "true"
-  ? cloudstreamsconnection.project..maheshrepo1..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:kumatest.cr.authSchemeType
-  : basic
-  ? cloudstreamsconnection.project..maheshrepo1..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:kumatest.cn.tcpNoDelay
-  : "false"
-  ? cloudstreamsconnection.project..maheshrepo1..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:kumatest.cn.validateAfterInactivity
-  : "1000"
-  ? cloudstreamsconnection.project..maheshrepo1..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:kumatest.cr.preemptiveAuthEnabled
-  : "false"
+  ? cloudstreamsconnection.project..maheshrepo1..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:kuma.oauth_v20.accessTokenRefreshURL
+  : https://login.salesforce.com/services/oauth2/token
   ? cloudstreamsconnection.project..maheshrepo1..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:kumatest.cn.sockBuffSize
   : "8192"
-  ? cloudstreamsconnection.project..maheshrepo1..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:kumatest.poolable
-  : "true"
-  ? cloudstreamsconnection.project..maheshrepo1..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:kumatest.pr.useChunking
+  ? cloudstreamsconnection.project..maheshrepo1..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:testSoap.cn.retryCount
+  : "3"
+  ? cloudstreamsconnection.project..maheshrepo1..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:testSoap.cn.providerUrl
+  : https://orgfarm-f511aefe02-dev-ed.develop.my.salesforce.com/services/Soap/u/53.0
+  ? cloudstreamsconnection.project..maheshrepo1..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:kuma.cx.grant_type
+  : refresh_token
+  ? cloudstreamsconnection.project..maheshrepo1..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:kuma.cn.providerUrl
+  : https://orgfarm-f511aefe02-dev-ed.develop.my.salesforce.com/services/Soap/u/53.0
+  ? cloudstreamsconnection.project..maheshrepo1..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:kuma.cn.idleTimeout
+  : "-1"
+  ? cloudstreamsconnection.project..maheshrepo1..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:testSoap.connectionEnabled
   : "false"
+  ? cloudstreamsconnection.project..maheshrepo1..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:kumatest.rh.requestHeaderValues
+  : "text/xml,login"
+  ? cloudstreamsconnection.project..maheshrepo1..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:testSoap.poolable
+  : "true"
+  ? cloudstreamsconnection.project..maheshrepo1..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:testSoap.cn.keepAliveInterval
+  : "300000"
+  ? cloudstreamsconnection.project..maheshrepo1..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:kuma.cn.retryCount
+  : "3"
+  jdbcfunc.SAPTxStore.failFastMode: false
+  ? cloudstreamsconnection.project..maheshrepo1..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:kumatest.maximumPoolSize
+  : "10"
+  ? cloudstreamsconnection.project..maheshrepo1..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:testSoap.poolIncrementSize
+  : "1"
+  ? cloudstreamsconnection.project..maheshrepo1..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:kuma.oauth.consumerId
+  : 3MVG97L7PWbPq6Uyep76O9fpPy2_uHcvG1f.M13oVezKgr7BCIES_ekum5zVVOtSUzassuRByKdQPlSLgiA5_
+  ? cloudstreamsconnection.project..maheshrepo1..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:testSoap.cn.tcpNoDelay
+  : "false"
+  ? cloudstreamsconnection.project..maheshrepo1..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:kumatest.connectionEnabled
+  : "false"
+  ? cloudstreamsconnection.project..maheshrepo1..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:kuma.blockTimeout
+  : "1000"
+  ? cloudstreamsconnection.project..maheshrepo1..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:kumatest.poolIncrementSize
+  : "1"
+  ? cloudstreamsconnection.project..maheshrepo1..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:testSoap.pr.useChunking
+  : "false"
+  ? cloudstreamsconnection.project..maheshrepo1..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:kuma.oauth_v20.authorizationHeaderPrefix
+  : Bearer
+  ? cloudstreamsconnection.project..maheshrepo1..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:kuma.maximumPoolSize
+  : "10"
+  ? cloudstreamsconnection.project..maheshrepo1..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:kumatest.pr.userAgent
+  : Cloudstreams
+  ? cloudstreamsconnection.project..maheshrepo1..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:kumatest.sessionExpiry
+  : "14"
+  ? cloudstreamsconnection.project..maheshrepo1..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:kumatest.minimumPoolSize
+  : "1"
+  ? cloudstreamsconnection.project..maheshrepo1..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:testSoap.cn.socketStaleCheck
+  : "true"
+  ? cloudstreamsconnection.project..maheshrepo1..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:kumatest.cn.retryIfRequestSentOk
+  : "true"
+  ? cloudstreamsconnection.project..maheshrepo1..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:kuma.minimumPoolSize
+  : "1"
+  ? cloudstreamsconnection.project..maheshrepo1..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:kuma.cn.socketLinger
+  : "-1"
   ? cloudstreamsconnection.project..maheshrepo1..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:kumatest.cr.username
   : rima.barman.b2b4497cd227@agentforce.com
+  ? cloudstreamsconnection.project..maheshrepo1..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:testSoap.startupBackoffSecs
+  : "10"
+  ? cloudstreamsconnection.project..maheshrepo1..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:kuma.oauth_v20.scope
+  : offline_access api refresh_token
   ? cloudstreamsconnection.project..maheshrepo1..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:kumatest.timeoutType
   : fixed
   ? cloudstreamsconnection.project..maheshrepo1..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:kumatest.cn.socketStaleCheck
   : "true"
-  ? cloudstreamsconnection.project..maheshrepo1..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:kumatest.pr.httpContentCharSet
-  : ISO-8859-1
-  ? cloudstreamsconnection.project..maheshrepo1..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:kumatest.rh.requestHeaderValues
-  : "text/xml,login"
-  ? cloudstreamsconnection.project..maheshrepo1..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:kumatest.startupBackoffSecs
-  : "10"
+  ? cloudstreamsconnection.project..maheshrepo1..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:testSoap.pr.useExpectCont
+  : "false"
+  ? cloudstreamsconnection.project..maheshrepo1..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:kuma.cn.enableSNI
+  : "true"
+  ? cloudstreamsconnection.project..maheshrepo1..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:kuma.cn.readTimeout
+  : "180000"
+  ? cloudstreamsconnection.project..maheshrepo1..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:kuma.cn.socketStaleCheck
+  : "true"
+  ? cloudstreamsconnection.project..maheshrepo1..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:testSoap.cn.connectTimeout
+  : "180000"
+  ? cloudstreamsconnection.project..maheshrepo1..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:testSoap.cr.preemptiveAuthEnabled
+  : "false"
   ? cloudstreamsconnection.project..maheshrepo1..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:kumatest.cn.socketLinger
   : "-1"
-  ? cloudstreamsconnection.project..maheshrepo1..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:kumatest.cn.keepAliveInterval
-  : "300000"
+  ? cloudstreamsconnection.project..maheshrepo1..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:kuma.oauth_v20.accessTokenRefreshURLRequest
+  : Body Query String
   ? cloudstreamsconnection.project..maheshrepo1..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:kumatest.cn.connectTimeout
   : "180000"
+  ? cloudstreamsconnection.project..maheshrepo1..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:testSoap.cn.validateAfterInactivity
+  : "1000"
+  ? cloudstreamsconnection.project..maheshrepo1..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:kuma.timeoutType
+  : auto
   ? cloudstreamsconnection.project..maheshrepo1..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:kumatest.cn.enableSNI
   : "true"
+  ? cloudstreamsconnection.project..maheshrepo1..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:kumatest.expireTimeout
+  : "1000"
+  ? cloudstreamsconnection.project..maheshrepo1..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:testSoap.pr.httpContentCharSet
+  : ISO-8859-1
+  ? cloudstreamsconnection.project..maheshrepo1..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:testSoap.pr.followServerRedirects
+  : "true"
+  ? cloudstreamsconnection.project..maheshrepo1..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:kumatest.pr.followServerRedirects
+  : "true"
+  ? cloudstreamsconnection.project..maheshrepo1..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:kumatest.rh.requestHeaderNames
+  : "Content-Type,SOAPAction"
+  ? cloudstreamsconnection.project..maheshrepo1..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:kuma.poolable
+  : "true"
+  ? cloudstreamsconnection.project..maheshrepo1..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:kumatest.pr.useExpectCont
+  : "false"
+  ? cloudstreamsconnection.project..maheshrepo1..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:kuma.cn.enableCompression
+  : "false"
+  ? cloudstreamsconnection.project..maheshrepo1..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:kumatest.cr.password
+  : "{AES}/69gGBoAT2guVtbr7K3CXpRj9rq5q59YEEkOzaiJgqaBi+qfuZgBwz3iFvqDWl1P"
+  ? iscloudstreamsconnectorservice.project..maheshrepo1..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..operations..actions:kumatestsoap.virtualServiceName
+  : WmCloudStreams.SoapVS
+  ? cloudstreamsconnection.project..maheshrepo1..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:kumatest.pr.serverRedirectMax
+  : "5"
+  ? cloudstreamsconnection.project..maheshrepo1..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:kumatest.pr.allowCircularRedirects
+  : "true"
+  ? cloudstreamsconnection.project..maheshrepo1..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:kumatest.blockTimeout
+  : "1000"
+  ? cloudstreamsconnection.project..maheshrepo1..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:kumatest.cn.enableCompression
+  : "false"
+  ? cloudstreamsconnection.project..maheshrepo1..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:testSoap.pr.protocolVersion
+  : HTTP/1.1
+  jdbcfunc.SAPTxStore.connPoolAlias: SAP TxStore Pool
+  ? cloudstreamsconnection.project..maheshrepo1..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:kuma.cn.hostnameVerifier
+  : org.apache.http.conn.ssl.DefaultHostnameVerifier
+  ? cloudstreamsconnection.project..maheshrepo1..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:kumatest.cn.tcpNoDelay
+  : "false"
+  ? cloudstreamsconnection.project..maheshrepo1..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:kumatest.poolable
+  : "true"
+  ? cloudstreamsconnection.project..maheshrepo1..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:kumatest.pr.useChunking
+  : "false"
+  ? cloudstreamsconnection.project..maheshrepo1..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:kuma.cn.validateAfterInactivity
+  : "1000"
+  ? cloudstreamsconnection.project..maheshrepo1..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:testSoap.expireTimeout
+  : "1000"
+  ? cloudstreamsconnection.project..maheshrepo1..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:kuma.startupBackoffSecs
+  : "10"
+  ? cloudstreamsconnection.project..maheshrepo1..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:kuma.oauth.consumerSecret
+  : "{AES}AicILy8RyQFZ+0UWhsR8Et2hvNk13xGJI6AFcnbCu2j287dmuXi8hSkBMsBkYj3Si2a/NtjE1J31e6P02a6nQWmK1wuN3U1rA1B0VhuZoUw="
+  ? cloudstreamsconnection.project..maheshrepo1..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:testSoap.cn.reuseAddr
+  : "false"
+  ? cloudstreamsconnection.project..maheshrepo1..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:testSoap.cn.readTimeout
+  : "180000"
+  ? cloudstreamsconnection.project..maheshrepo1..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:kuma.cn.connectTimeout
+  : "180000"
+  ? cloudstreamsconnection.project..maheshrepo1..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:kumatest.pr.httpContentCharSet
+  : ISO-8859-1
+  ? cloudstreamsconnection.project..maheshrepo1..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:kuma.cn.sockBuffSize
+  : "8192"
+  ? cloudstreamsconnection.project..maheshrepo1..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:kumatest.cn.keepAliveInterval
+  : "300000"
+  ? cloudstreamsconnection.project..maheshrepo1..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:testSoap.cn.socketLinger
+  : "-1"
+  ? cloudstreamsconnection.project..maheshrepo1..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:kumatest.cn.providerUrl
+  : https://orgfarm-f511aefe02-dev-ed.develop.my.salesforce.com/services/Soap/u/53.0
+  ? cloudstreamsconnection.project..maheshrepo1..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:testSoap.startupRetryCount
+  : "0"
+  ? cloudstreamsconnection.project..maheshrepo1..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:kuma.cn.tcpNoDelay
+  : "false"
+  ? cloudstreamsconnection.project..maheshrepo1..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:testSoap.minimumPoolSize
+  : "1"
+  ? cloudstreamsconnection.project..maheshrepo1..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:kuma.cn.retryIfRequestSentOk
+  : "true"
+  ? iscloudstreamsconnectorservice.project..maheshrepo1..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..operations..actions:kumatestsoap.connectionAlias
+  : project.maheshrepo1.WmSalesforceProvider.com_softwareag_cloudstreams_salesforce_v53.connections:kumatest
+  ? cloudstreamsconnection.project..maheshrepo1..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:testSoap.pr.userAgent
+  : Cloudstreams
+  ? cloudstreamsconnection.project..maheshrepo1..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:testSoap.cn.hostnameVerifier
+  : org.apache.http.conn.ssl.DefaultHostnameVerifier
+  ? cloudstreamsconnection.project..maheshrepo1..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:testSoap.rh.requestHeaderNames
+  : "Content-Type,SOAPAction"
+  ? cloudstreamsconnection.project..maheshrepo1..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:testSoap.sessionExpiry
+  : "14"
+  ? cloudstreamsconnection.project..maheshrepo1..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:kumatest.cn.idleTimeout
+  : "-1"
+  ? cloudstreamsconnection.project..maheshrepo1..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:kuma.expireTimeout
+  : "1000"
+  ? cloudstreamsconnection.project..maheshrepo1..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:kumatest.startupRetryCount
+  : "0"
+  ? cloudstreamsconnection.project..maheshrepo1..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:testSoap.cr.password
+  : "{AES}/69gGBoAT2guVtbr7K3CXpRj9rq5q59YEEkOzaiJgqaBi+qfuZgBwz3iFvqDWl1P"
+  ? cloudstreamsconnection.project..maheshrepo1..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:kuma.oauth_v20.authorizationServerUrl
+  : https://login.salesforce.com/services/oauth2/authorize
+  ? cloudstreamsconnection.project..maheshrepo1..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:kumatest.cr.authSchemeType
+  : basic
+  ? cloudstreamsconnection.project..maheshrepo1..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:kumatest.cn.validateAfterInactivity
+  : "1000"
+  ? cloudstreamsconnection.project..maheshrepo1..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:kuma.oauth_v20.authenticationServerUrl
+  : https://login.salesforce.com/services/oauth2/token
+  ? cloudstreamsconnection.project..maheshrepo1..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:testSoap.cn.enableSNI
+  : "true"
+  ? cloudstreamsconnection.project..maheshrepo1..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:kumatest.cr.preemptiveAuthEnabled
+  : "false"
+  ? cloudstreamsconnection.project..maheshrepo1..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:testSoap.cr.username
+  : rima.barman.b2b4497cd227@agentforce.com
+  ? cloudstreamsconnection.project..maheshrepo1..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:kuma.cn.reuseAddr
+  : "false"
+  ? cloudstreamsconnection.project..maheshrepo1..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:testSoap.cn.idleTimeout
+  : "-1"
+  ? cloudstreamsconnection.project..maheshrepo1..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:kuma.connectionEnabled
+  : "true"
+  ? cloudstreamsconnection.project..maheshrepo1..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:testSoap.rh.requestHeaderValues
+  : "text/xml,login"
+  ? cloudstreamsconnection.project..maheshrepo1..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:kuma.oauth.accessToken
+  : "{AES}dHW1JP6pNt3N5J6D4loNv0FAgIbNZikz91Oey6JuQfLg9nNJIUyPx5Jz/s/0X6Jky9eul8R9syVcQjEVEtwi5vdF4/7KOeLwFsLWcSpg9g13V6O1oaPTpoScEnJ8zluAky4zIB89Go9LgUhYbnbch2mK1wuN3U1rA1B0VhuZoUw="
+  ? cloudstreamsconnection.project..maheshrepo1..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:testSoap.maximumPoolSize
+  : "10"
+  ? cloudstreamsconnection.project..maheshrepo1..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:kuma.cn.keepAliveInterval
+  : "300000"
+  ? cloudstreamsconnection.project..maheshrepo1..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:kumatest.startupBackoffSecs
+  : "10"
+  ? cloudstreamsconnection.project..maheshrepo1..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:kuma.oauth_v20.refreshAccessToken
+  : "true"
+  ? cloudstreamsconnection.project..maheshrepo1..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:testSoap.timeoutType
+  : fixed
+  ? cloudstreamsconnection.project..maheshrepo1..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:testSoap.cr.authSchemeType
+  : basic
   ? cloudstreamsconnection.project..maheshrepo1..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:kumatest.pr.protocolVersion
   : HTTP/1.1
