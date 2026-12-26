@@ -1,0 +1,12 @@
+version: "1.0"
+info:
+  model: int-scaffold
+packages:
+- name: MaheshRepo1Project
+  gitServerName: MaheshRepo
+  gitUrl: https://github.com/kuma1988
+  gitUsername: kuma1988
+  gitBranch: main
+configurationVariables:
+  jdbcfunc.SAPTxStore.failFastMode: false
+  jdbcfunc.SAPTxStore.connPoolAlias: SAP TxStore Pool
