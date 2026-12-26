@@ -45,9 +45,8 @@
   <value name="retry_max">0</value>
   <value name="retry_interval">0</value>
   <record name="node_hints" javaclass="com.wm.util.Values">
-    <value name="createdBy">mahesh</value>
-    <value name="createdDate">1798264486503</value>
-    <value name="lastModifiedDate">1798264486503</value>
+    <value name="lastModifiedBy">mahesh</value>
+    <value name="lastModifiedDate">1798264771149</value>
     <value name="displayName">SFtest</value>
     <value name="description"></value>
     <array name="appList" type="record" depth="1">
@@ -63,10 +62,10 @@
         <value name="name">Salesforce® CRM SOAP</value>
         <value name="providerName">WmSalesforceProvider</value>
         <record name="operation" javaclass="com.wm.util.Values">
-          <value name="operationName">kumatestsoap</value>
+          <value name="operationName">kuma</value>
           <value name="isCustom">true</value>
           <value name="operationType">actions</value>
-          <value name="connectionType">sagcloud</value>
+          <value name="connectionType">sagcloud_oauth_v20_authorization_code</value>
           <value name="projectName">project.maheshrepo1</value>
         </record>
         <value name="appType">predefined</value>
@@ -87,12 +86,12 @@
         <Boolean name="allowUpdateApplication">false</Boolean>
         <double name="rank" type="Double">1.2000000000000002</double>
         <record name="connection" javaclass="com.wm.util.Values">
-          <value name="connectionName">kumatest</value>
-          <value name="connectionType">sagcloud</value>
+          <value name="connectionName">kuma</value>
+          <value name="connectionType">sagcloud_oauth_v20_authorization_code</value>
           <null name="description"/>
         </record>
-        <value name="connectionNSName">project.maheshrepo1.WmSalesforceProvider.com_softwareag_cloudstreams_salesforce_v53.connections:kumatest</value>
-        <value name="connectionType">sagcloud</value>
+        <value name="connectionNSName">project.maheshrepo1.WmSalesforceProvider.com_softwareag_cloudstreams_salesforce_v53.connections:kuma</value>
+        <value name="connectionType">sagcloud_oauth_v20_authorization_code</value>
         <Boolean name="accountReferenceResolved">true</Boolean>
         <Boolean name="serviceReferenceResolved">true</Boolean>
         <array name="map" type="object" depth="1" javaclass="java.lang.Object">
@@ -103,7 +102,8 @@
         </array>
         <array name="lookupTransformer" type="object" depth="1" javaclass="java.lang.Object">
         </array>
-        <null name="mapSet"/>
+        <array name="mapSet" type="object" depth="1" javaclass="java.lang.Object">
+        </array>
         <array name="inputMap" type="object" depth="1" javaclass="java.lang.Object">
         </array>
         <array name="outputMap" type="object" depth="1" javaclass="java.lang.Object">
@@ -113,6 +113,7 @@
         <number name="nodeIndex" type="Long">0</number>
         <number name="lineNumberForDebug" type="Long">1</number>
         <null name="outputMapSet"/>
+        <value name="nodePathForDebug">0</value>
       </record>
     </record>
   </record>
